@@ -21,7 +21,7 @@
         ?>
         <?php if ( $subscribe_form && blog_shortcode_available( $subscribe_form ) ) : ?>
             <div class="subscribe" id="subscribe">
-                <h2 class="subscribe__title"><?php esc_html_e( 'Subscribe to our news letter to get latest updates and news', 'blog' ); ?></h2>
+                <h2 class="subscribe__title"><?php esc_html_e( 'Subscribe to our newsletter to get the latest travel stories and news', 'blog' ); ?></h2>
 
                 <div class="subscribe__form">
                     <?php echo do_shortcode( $subscribe_form ); ?>
@@ -30,11 +30,24 @@
         <?php endif; ?>
 
         <div class="site-footer__bottom">
-            <address class="site-footer__contacts">
-                <?php echo esc_html( blog_option( 'address' ) ); ?><br>
-                <a href="mailto:<?php echo esc_attr( blog_option( 'email' ) ); ?>"><?php echo esc_html( blog_option( 'email' ) ); ?></a>
-                <a href="tel:<?php echo esc_attr( preg_replace( '/[^\d+]/', '', blog_option( 'phone' ) ) ); ?>"><?php echo esc_html( blog_option( 'phone' ) ); ?></a>
-            </address>
+            <?php
+            $address = blog_option( 'address' );
+            $email   = blog_option( 'email' );
+            $phone   = blog_option( 'phone' );
+            ?>
+            <?php if ( $address || $email || $phone ) : ?>
+                <address class="site-footer__contacts">
+                    <?php if ( $address ) : ?>
+                        <?php echo esc_html( $address ); ?><br>
+                    <?php endif; ?>
+                    <?php if ( $email ) : ?>
+                        <a href="mailto:<?php echo esc_attr( $email ); ?>"><?php echo esc_html( strtolower( $email ) ); ?></a>
+                    <?php endif; ?>
+                    <?php if ( $phone ) : ?>
+                        <a href="tel:<?php echo esc_attr( preg_replace( '/[^\d+]/', '', $phone ) ); ?>"><?php echo esc_html( $phone ); ?></a>
+                    <?php endif; ?>
+                </address>
+            <?php endif; ?>
 
             <?php
             $links = array();

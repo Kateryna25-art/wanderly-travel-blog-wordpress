@@ -5,9 +5,9 @@ function blog_customizer_defaults() {
     return array(
         'subscribe_url' => '#subscribe',
         'subscribe_form' => '',
-        'address'       => 'Finstreet 118 2561 Fintown',
-        'email'         => 'Hello@finsweet.com',
-        'phone'         => '020 7993 2905',
+        'address'       => '',
+        'email'         => 'hello@wanderly.blog',
+        'phone'         => '',
         'facebook'      => '#',
         'twitter'       => '#',
         'instagram'     => '#',

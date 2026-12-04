@@ -1,7 +1,7 @@
 <?php
 defined( 'ABSPATH' ) || exit;
 
-$section_title = ! empty( $args['title'] ) ? $args['title'] : blog_front_field( 'categories_title', 'Choose A Catagory' );
+$section_title = ! empty( $args['title'] ) ? $args['title'] : blog_front_field( 'categories_title', 'Choose a Category' );
 $modifier      = ! empty( $args['modifier'] ) ? ' categories--' . $args['modifier'] : '';
 
 $terms = get_terms( array(

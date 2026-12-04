@@ -9,8 +9,8 @@ get_header();
 
 $stats = array(
     array( '12+', 'Blogs Published' ),
-    array( '18K+', 'Views on Finsweet' ),
-    array( '30K+', 'Total active Users' ),
+    array( '18K+', 'Monthly readers' ),
+    array( '30K+', 'Community members' ),
 );
 ?>
 
@@ -20,9 +20,9 @@ $stats = array(
             <div class="about-intro__head">
                 <div class="about-intro__card">
                     <p class="label"><?php echo esc_html( blog_field( 'intro_label', 'About us' ) ); ?></p>
-                    <h1 class="about-intro__title"><?php echo esc_html( blog_field( 'intro_title', 'We are a team of content writers who share their learnings' ) ); ?></h1>
+                    <h1 class="about-intro__title"><?php echo esc_html( blog_field( 'intro_title', 'We are a team of travellers who share stories from the road' ) ); ?></h1>
                 </div>
-                <p class="text about-intro__text"><?php echo esc_html( blog_field( 'intro_text', 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.' ) ); ?></p>
+                <p class="text about-intro__text"><?php echo esc_html( blog_field( 'intro_text', 'Wanderly is a travel and lifestyle blog for people who like to take their time. We write about slow journeys, local food, cosy places to stay and the habits that help us feel at home anywhere in the world.' ) ); ?></p>
             </div>
 
             <?php
@@ -56,35 +56,32 @@ $stats = array(
         <div class="container">
             <div class="mission__box">
                 <div>
-                    <p class="label"><?php echo esc_html( blog_field( 'mission_label', 'Our mision' ) ); ?></p>
-                    <h2 class="mission__title"><?php echo esc_html( blog_field( 'mission_title', 'Creating valuable content for creatives all around the world' ) ); ?></h2>
-                    <p class="text mission__text"><?php echo esc_html( blog_field( 'mission_text', 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Non blandit massa enim nec. Scelerisque viverra mauris in aliquam sem. At risus viverra adipiscing at in tellus.' ) ); ?></p>
+                    <p class="label"><?php echo esc_html( blog_field( 'mission_label', 'Our mission' ) ); ?></p>
+                    <h2 class="mission__title"><?php echo esc_html( blog_field( 'mission_title', 'Helping curious people travel slower, deeper and more mindfully' ) ); ?></h2>
+                    <p class="text mission__text"><?php echo esc_html( blog_field( 'mission_text', 'We share honest itineraries, local tips and real budgets so every reader can plan a trip that feels personal — and leave each place a little better than they found it.' ) ); ?></p>
                 </div>
                 <div>
                     <p class="label"><?php echo esc_html( blog_field( 'vision_label', 'Our vision' ) ); ?></p>
-                    <h2 class="mission__title"><?php echo esc_html( blog_field( 'vision_title', 'A platform that empowers individuals to improve' ) ); ?></h2>
-                    <p class="text mission__text"><?php echo esc_html( blog_field( 'vision_text', 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Non blandit massa enim nec. Scelerisque viverra mauris in aliquam sem. At risus viverra adipiscing at in tellus.' ) ); ?></p>
+                    <h2 class="mission__title"><?php echo esc_html( blog_field( 'vision_title', 'A world that feels closer, kinder and easier to explore' ) ); ?></h2>
+                    <p class="text mission__text"><?php echo esc_html( blog_field( 'vision_text', 'We want Wanderly to be the place you open before every trip and after every return: a community where travel stories turn into practical ideas, new friendships and a more balanced everyday life.' ) ); ?></p>
                 </div>
             </div>
         </div>
     </section>
 
     <?php
-    $subtitle = 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.';
-    $text     = 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat.';
-
     get_template_part( 'template-parts/components/media-text', null, array(
-        'title'    => blog_field( 'team_title', 'Our team of creatives' ),
-        'subtitle' => blog_field( 'team_subtitle', $subtitle ),
-        'text'     => blog_field( 'team_text', $text ),
+        'title'    => blog_field( 'team_title', 'Our team of travellers' ),
+        'subtitle' => blog_field( 'team_subtitle', 'Writers, photographers and planners who spend more time on trains than at their desks.' ),
+        'text'     => blog_field( 'team_text', 'Each of us has a favourite way to see the world: road trips along the coast, long hikes in the mountains or a week in one neighbourhood with a notebook and a good café nearby. Together we test every route, check every tip and write only about places we have actually visited.' ),
         'image'    => blog_field( 'team_image' ),
         'decor'    => 'square',
     ) );
 
     get_template_part( 'template-parts/components/media-text', null, array(
         'title'    => blog_field( 'story_title', 'Why we started this Blog' ),
-        'subtitle' => blog_field( 'story_subtitle', $subtitle ),
-        'text'     => blog_field( 'story_text', $text ),
+        'subtitle' => blog_field( 'story_subtitle', 'It all started with a shared notebook of tips for friends planning their first big trip.' ),
+        'text'     => blog_field( 'story_text', 'Messages with questions about routes, budgets and packing lists kept coming, so we decided to put all the answers in one place. Today Wanderly is a growing collection of guides and personal stories about travel and everyday life — written to help you plan less, notice more and enjoy the journey.' ),
         'image'    => blog_field( 'story_image' ),
         'decor'    => 'circle',
         'reverse'  => true,

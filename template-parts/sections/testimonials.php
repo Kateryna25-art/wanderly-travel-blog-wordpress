@@ -31,7 +31,7 @@ if ( ! $slides ) {
             <div class="testimonials__intro">
                 <p class="label"><?php echo esc_html( blog_front_field( 'testimonials_label', 'Testimonials' ) ); ?></p>
                 <h2 class="testimonials__title"><?php echo esc_html( blog_front_field( 'testimonials_title', 'What people say about our blog' ) ); ?></h2>
-                <p class="testimonials__text"><?php echo esc_html( blog_front_field( 'testimonials_text', 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.' ) ); ?></p>
+                <p class="testimonials__text"><?php echo esc_html( blog_front_field( 'testimonials_text', 'Readers from all over the world tell us how our guides and stories helped them plan their next adventure.' ) ); ?></p>
             </div>
 
             <div class="testimonials__slider" data-slider>

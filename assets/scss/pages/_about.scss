@@ -169,6 +169,11 @@
     @include h3;
     max-width: 26rem;
     margin-top: 1.5rem;
+
+    // Two-column layout: reserve 3 lines so the paragraphs below start at the same height.
+    @media (min-width: 992px) {
+      min-height: 7.5rem;
+    }
   }
 
   &__text {
